@@ -1,0 +1,28 @@
+<div class="edit-container">
+    <h2>{{ isEditMode ? 'Edit Person' : 'Add Person' }}</h2>
+  
+    <form (ngSubmit)="savePerson()" #personForm="ngForm">
+  
+      <label for="name">Name:</label>
+      <input type="text" id="name" required [(ngModel)]="person.name" name="name" #name="ngModel" />
+      <div *ngIf="name.invalid && name.touched" class="error">Name is required.</div>
+  
+      <label for="age">Age:</label>
+      <input type="number" id="age" required [(ngModel)]="person.age" name="age" #age="ngModel" />
+      <div *ngIf="age.invalid && age.touched" class="error">Age is required.</div>
+  
+      <label for="email">Email:</label>
+      <input type="email" id="email" [(ngModel)]="person.email" name="email" />
+  
+      <label for="phone">Phone:</label>
+      <input type="tel" id="phone" [(ngModel)]="person.phone" name="phone" />
+  
+      <label for="address">Address:</label>
+      <textarea id="address" [(ngModel)]="person.address" name="address"></textarea>
+  
+      <button type="submit" [disabled]="personForm.invalid">
+        {{ isEditMode ? 'Update' : 'Add' }} Person
+      </button>
+    </form>
+  </div>
+  

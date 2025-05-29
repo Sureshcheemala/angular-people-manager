@@ -1,0 +1,104 @@
+/* Container */
+.container {
+    max-width: 600px;
+    margin: 20px auto;
+    font-family: Arial, sans-serif;
+    padding: 10px;
+    background-color: #f9f9f9;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  }
+  
+  /* Heading */
+  h2 {
+    text-align: center;
+    color: #333;
+  }
+  
+  /* List styles */
+  ul.people-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  ul.people-list li {
+    background: white;
+    margin-bottom: 10px;
+    padding: 12px 15px;
+    border-radius: 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #ddd;
+    transition: background-color 0.3s ease;
+    cursor: default;
+  }
+  
+  ul.people-list li:hover {
+    background-color: #f0f8ff;
+  }
+  
+  /* Person details */
+  .person-info {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .person-name {
+    font-weight: bold;
+    font-size: 1.1em;
+    color: #007bff;
+  }
+  
+  .person-age {
+    font-size: 0.9em;
+    color: #666;
+  }
+  
+  /* Action buttons */
+  .actions {
+    display: flex;
+    gap: 10px;
+  }
+  
+  button {
+    background-color: #007bff;
+    border: none;
+    padding: 6px 10px;
+    color: white;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 0.9em;
+    transition: background-color 0.3s ease;
+  }
+  
+  button:hover {
+    background-color: #0056b3;
+  }
+  
+  /* Error and loading messages */
+  .error {
+    color: red;
+    text-align: center;
+    margin-top: 15px;
+  }
+  
+  .loading {
+    text-align: center;
+    color: #555;
+    margin-top: 15px;
+  }
+  
+  /* Responsive */
+  @media (max-width: 480px) {
+    ul.people-list li {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    
+    .actions {
+      margin-top: 8px;
+    }
+  }
+  
