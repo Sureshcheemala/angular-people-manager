@@ -1,5 +1,7 @@
 # AngularPeopleManager
 
+[**Try the interactive demo →**](https://sureshcheemala.github.io/demos/#people) · Angular & Express preview with sample data. Changes stay in the browser.
+
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 8.3.29.
 
 ## Development server
